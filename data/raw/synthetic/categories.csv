@@ -1,0 +1,11 @@
+category_id,category_name,data_source,is_synthetic,generation_version,created_at
+1,Analgesic,synthetic,True,v1.0,2026-12-29T14:00:35+00:00
+2,Antihistamine,synthetic,True,v1.0,2026-12-29T14:00:35+00:00
+3,Antacid,synthetic,True,v1.0,2026-12-29T14:00:35+00:00
+4,Antibiotic,synthetic,True,v1.0,2026-12-29T14:00:35+00:00
+5,Antipyretic,synthetic,True,v1.0,2026-12-29T14:00:35+00:00
+6,Antiseptic,synthetic,True,v1.0,2026-12-29T14:00:35+00:00
+7,Bronchodilator,synthetic,True,v1.0,2026-12-29T14:00:35+00:00
+8,Electrolyte,synthetic,True,v1.0,2026-12-29T14:00:35+00:00
+9,Multivitamin,synthetic,True,v1.0,2026-12-29T14:00:35+00:00
+10,Oral Rehydration,synthetic,True,v1.0,2026-12-29T14:00:35+00:00

@@ -1,0 +1,6 @@
+supplier_id,supplier_name,lead_time_days,reliability_score,data_source,is_synthetic,generation_version,created_at
+1,Fictional Sunrise Supply Co.,4,0.83,synthetic,True,v1.0,2026-12-29T14:00:35+00:00
+2,Fictional Northstar Pharma Wholesale,3,0.82,synthetic,True,v1.0,2026-12-29T14:00:35+00:00
+3,Fictional Blueowl Medical Traders,7,0.94,synthetic,True,v1.0,2026-12-29T14:00:35+00:00
+4,Fictional Pinehill Distributors,6,0.9,synthetic,True,v1.0,2026-12-29T14:00:35+00:00
+5,Fictional Cloudberry Med Supply,6,0.91,synthetic,True,v1.0,2026-12-29T14:00:35+00:00

@@ -1,0 +1,21 @@
+medicine_id,medicine_name,category_id,unit,selling_price,purchase_cost,is_active,data_source,is_synthetic,generation_version,created_at
+1,Generic Analgesic Tablet 500 mg,1,tablet,2.5,1.2,True,synthetic,True,v1.0,2026-12-29T14:00:35+00:00
+2,Generic Analgesic Tablet 650 mg,1,tablet,3.2,1.6,True,synthetic,True,v1.0,2026-12-29T14:00:35+00:00
+3,Generic Analgesic Gel 30 g,1,tube,27.0,15.0,True,synthetic,True,v1.0,2026-12-29T14:00:35+00:00
+4,Generic Antihistamine Tablet 10 mg,2,tablet,2.0,0.9,True,synthetic,True,v1.0,2026-12-29T14:00:35+00:00
+5,Generic Antihistamine Syrup 100 ml,2,bottle,32.0,18.0,True,synthetic,True,v1.0,2026-12-29T14:00:35+00:00
+6,Generic Antacid Tablet,3,tablet,2.4,1.1,True,synthetic,True,v1.0,2026-12-29T14:00:35+00:00
+7,Generic Antacid Suspension 200 ml,3,bottle,38.0,22.0,True,synthetic,True,v1.0,2026-12-29T14:00:35+00:00
+8,Generic Antibiotic Capsule 250 mg,4,capsule,8.0,4.5,True,synthetic,True,v1.0,2026-12-29T14:00:35+00:00
+9,Generic Antibiotic Capsule 500 mg,4,capsule,12.5,7.2,True,synthetic,True,v1.0,2026-12-29T14:00:35+00:00
+10,Generic Antipyretic Tablet 500 mg,5,tablet,2.2,1.0,True,synthetic,True,v1.0,2026-12-29T14:00:35+00:00
+11,Generic Antipyretic Suspension 100 ml,5,bottle,28.0,16.0,True,synthetic,True,v1.0,2026-12-29T14:00:35+00:00
+12,Generic Antiseptic Solution 100 ml,6,bottle,25.0,14.0,True,synthetic,True,v1.0,2026-12-29T14:00:35+00:00
+13,Generic Antiseptic Ointment 20 g,6,tube,22.0,12.0,True,synthetic,True,v1.0,2026-12-29T14:00:35+00:00
+14,Generic Bronchodilator Inhaler,7,inhaler,140.0,85.0,True,synthetic,True,v1.0,2026-12-29T14:00:35+00:00
+15,Generic Bronchodilator Tablet,7,tablet,5.5,2.8,True,synthetic,True,v1.0,2026-12-29T14:00:35+00:00
+16,Generic Electrolyte Powder Sachet,8,sachet,6.0,3.0,True,synthetic,True,v1.0,2026-12-29T14:00:35+00:00
+17,Generic Electrolyte Solution 200 ml,8,bottle,34.0,19.0,True,synthetic,True,v1.0,2026-12-29T14:00:35+00:00
+18,Generic Multivitamin Tablet,9,tablet,7.0,3.5,True,synthetic,True,v1.0,2026-12-29T14:00:35+00:00
+19,Generic Multivitamin Syrup 200 ml,9,bottle,48.0,28.0,True,synthetic,True,v1.0,2026-12-29T14:00:35+00:00
+20,Generic Oral Rehydration Sachet,10,sachet,5.0,2.5,True,synthetic,True,v1.0,2026-12-29T14:00:35+00:00

@@ -1,0 +1,2 @@
+branch_id,branch_name,city,data_source,is_synthetic,generation_version,created_at
+1,Fictional Central Pharmacy,Demo City,synthetic,True,v1.0,2026-12-29T14:00:35+00:00

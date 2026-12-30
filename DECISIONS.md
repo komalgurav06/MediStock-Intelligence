@@ -132,6 +132,18 @@ These six decisions come from the project owner's update instruction, not from `
 - **Reason:** Fixes discrepancy #6, which had incorrectly attributed `reliability` to DA-02 §3.3.
 - **Impact:** `DECISIONS.md` discrepancy #6, `DATA_DICTIONARY.md` §6, `ARCHITECTURE.md` §5.1, `SRS.md` §5.1.
 
+### D-23 — Synthetic Daily Demand Pattern Assumptions (Step 2, NOT Medical Facts)
+- **Decision:** Generate `data/raw/synthetic/daily_synthetic_demand.csv` for 1 branch × 20 medicines × every day from 2023-01-01 to 2025-12-31 (1096 days, 21,920 rows) with `demand_qty` only. `sold_qty` and `lost_qty` are intentionally not generated now (they will come later from stock simulation). Uses a fixed-seed NumPy generator (`numpy.random.default_rng`, seed = 42) and Poisson-based daily demand.
+- **Origin:** User instruction for Milestone 2 step 2 (improved) — **project decision / synthetic assumption block, not PDF content and not medical fact**.
+- **Assumptions (all synthetic, illustrative only):**
+  - Base daily demand per medicine (units/day, before weekday/season/profile effects): med 1=22, 2=16, 3=6, 4=12, 5=5, 6=18, 7=4, 8=10, 9=7, 10=20, 11=5, 12=8, 13=7, 14=2, 15=9, 16=12, 17=4, 18=15, 19=3, 20=14.
+  - Weekday factor = 1.00 (Mon–Fri); weekend factor = 0.85 (Sat–Sun).
+  - Seasonal multipliers by category (month-based): Analgesic (cat 1) ×1.10 in Dec–Feb; Antihistamine (cat 2) ×1.10 in Dec–Feb; Antipyretic (cat 5) ×1.15 in Dec–Feb and ×1.05 in Jul–Sep; Bronchodilator (cat 7) ×1.15 in Dec–Feb; Electrolyte (cat 8) ×1.20 in Mar–Jun; Oral Rehydration (cat 10) ×1.25 in Mar–Jun; Antacid/Antibiotic/Antiseptic/Multivitamin have no seasonal rule (factor 1.0).
+  - Variability profiles (for XYZ/forecasting variety): **stable (12 meds, target X)** = med 1,2,4,6,8,10,12,13,15,16,18,20 use Poisson(expected_mean); **moderate (5 meds, target Y)** = med 3,5,7,9,11 use gamma-Poisson overdispersion (`MODERATE_GAMMA_SHAPE = 3.0`); **intermittent (3 meds, target Z)** = med 14,17,19 use many zero days with occasional spikes (`INTERMITTENT_ACTIVE_PROB = 0.30`, `INTERMITTENT_SPIKE_MULTIPLIER = 2.2`, Poisson spike when active).
+  - Expected mean before profile draw: `expected_mean = base_demand × weekday_or_weekend_factor × seasonal_factor`; `demand_qty` is a non-negative integer count from the profile generator.
+- **Reason:** Makes demand realistic enough for XYZ classification and forecasting (stable/moderate/intermittent mix) while staying simple, explainable, and reproducible; patterns are assumptions to be replaced/validated against real data later.
+- **Impact:** `src/data_ingestion/generate_daily_synthetic_demand.py`, `data/raw/synthetic/daily_synthetic_demand.csv`, and this decision record. `sold_qty`/`lost_qty` remain pending stock simulation.
+
 ---
 
 ## 2. The Five Rules We Should Never Compromise (DA-02 §9)

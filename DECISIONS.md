@@ -199,3 +199,9 @@ These six decisions come from the project owner's update instruction, not from `
 | Expiry calculation inaccurate | Batch-level FEFO simulation |
 | Incorrect financial savings | Baseline vs optimized simulation only |
 | Dashboard slow | SQL aggregation, caching, precomputed outputs |
+
+
+### D-25 — Database Load Notes (Project Decision)
+- `sale_items` has one row per batch allocation, so a (sale, medicine) pair can have 2 rows. Use SUM(quantity) for units sold. This corrects the D-24 wording "one line per (day, medicine)".
+- `daily_synthetic_demand` includes `branch_id` and filled `sold_qty`/`lost_qty`.
+- `created_at` is stored as TIMESTAMPTZ; `reliability_score` uses a 0 to 1 scale.
